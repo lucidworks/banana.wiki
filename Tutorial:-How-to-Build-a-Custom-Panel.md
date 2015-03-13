@@ -7,6 +7,10 @@ In this tutorial, we are going to show you how to build a new custom panel in Ba
   2. module.html  - this is the view code (visual representation on the dashboard) of the panel.
   3. editor.html  - 
 
-- 
+- Edit editor.html
+
+- Edit module.html
+
+- Edit module.js
 
 - Add the new panel name to panel_names array in [banana/src/config.js](xxx), so that it will show up in the drop-down box in the "Add Panel" interface.
