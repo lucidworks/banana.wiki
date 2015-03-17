@@ -1,3 +1,19 @@
+## Banana 1.5.0: Released on 2 January 2015
+
+This release includes the following key new features and improvements:
+
+1. _Multi queries support_ for all panels.
+2. A new _Multi-series panel_ based on D3.js provides a way to visualize more complex datasets, such as stock prices.
+3. A new _Tag Cloud panel_ helps you to easily create a tag or word cloud from your data using facet count.
+4. Various bug fixes and improvements:
+    - Fix warnings and errors with grunt jshint. [PR #47](https://github.com/LucidWorks/banana/pull/47)
+    - Support log axis for _Terms panel_ panel. [PR #56](https://github.com/LucidWorks/banana/pull/56)
+    - Added 'Info' tab to panels that displays rich and customized help messages. [PR #57](https://github.com/LucidWorks/banana/pull/57)
+    - Remove "Missing" and "Other" as default options in _Terms panel_.
+    - Edit regex in urlLink filter to allow * (ampersand) [Issue #64](https://github.com/LucidWorks/banana/issues/64)
+    - Fix individual tooltip in _Range Facet panel_.
+    - Fix issue when exporting dashboard to file in Safari.
+
 ## Banana 1.4.0: Released on 15 September 2014
 
 Banana 1.4.0 contains many new features, new panels, enhancements and bug fixes to improve the overall user experience and stability. Thank you to our growing community for your suggestions and contributions! Please continue sending us your feedbacks, so that we can further extend and improve Banana!
