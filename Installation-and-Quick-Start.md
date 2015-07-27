@@ -1,33 +1,37 @@
 ### Requirements
 * A modern web browser. The latest version of [Chrome](http://www.google.com/chrome/) and [Firefox](https://www.mozilla.org/en-US/firefox/new/) have been tested to work. [Safari](http://www.apple.com/safari/) also works, except for the "Export to File" feature for saving dashboards. We recommend that you use Chrome or Firefox while building dashboards.
-* Solr 5.x or 4.x (Solr server's endpoint must be open, or a proxy configured to allow access to it).
+* Solr 5 or 4 (Solr server's endpoint must be open, or a proxy configured to allow access to it).
 * A webserver (optional).
 
-
 ### Installation Options
-
 #### Run Banana Web App within your existing Solr instance
-Run Solr at least once to create the webapp directories  
+##### Solr 5 Instructions
+1. Run Solr at least once to create the webapp directory:
 
-		cd $SOLR_HOME/example  
-		java -jar start.jar
-		
-Copy banana folder to $SOLR_HOME/example/solr-webapp/webapp/
- 
-Browse to http://\<solr\_server\>:\<port\_number\>/solr/banana/src/index.html#/dashboard
+        cd $SOLR_HOME/bin/
+        ./solr start
 
-If your Solr server/port is different from [localhost:8983](http://localhost:8983), edit banana/src/config.js and banana/src/app/dashboards/default.json to enter the hostname and port that you are using. Remember that banana runs within the client browser, so provide a fully qualified domain name (FQDN), because the hostname and port number you provide should be resolvable from the client machines.
+2. Copy banana folder to $SOLR_HOME/server/solr-webapp/webapp/
+3. Browse to [http://localhost:8983/solr/banana/src/index.html](http://localhost:8983/solr/banana/src/index.html)
+
+##### Solr 4 Instructions
+1. Run Solr at least once to create the webapp directories:
+
+        cd $SOLR_HOME/example
+        java -jar start.jar
+	
+2. Copy banana folder to $SOLR_HOME/example/solr-webapp/webapp/
+3. Browse to [http://localhost:8983/solr/banana/src/index.html](http://localhost:8983/solr/banana/src/index.html)
+
+_**NOTES:**_ If your Solr server/port is different from [localhost:8983](http://localhost:8983), edit banana/src/config.js and banana/src/app/dashboards/default.json to enter the hostname and port that you are using. Remember that banana runs within the client browser, so provide a fully qualified domain name (FQDN), because the hostname and port number you provide should be resolvable from the client machines.
 
 If you have not created the data collections and ingested data into Solr, you will see an error message saying "Collection not found at .." You can use any connector to get data into Solr. If you want to use LogStash, please go to the Solr Output Plug-in for [LogStash Page](https://github.com/LucidWorks/solrlogmanager) for code, documentation and examples.
 
-
 #### Complete SLK Stack
+Lucidworks has packaged Solr, LogStash (with a Solr Output Plug-in), and Banana (the Solr port of Kibana), along with example collections and dashboards in order to rapidly enable proof-of-concepts and initial development/testing. See [http://www.lucidworks.com/lucidworks-silk/](http://www.lucidworks.com/lucidworks-silk/). 
 
-LucidWorks has packaged Solr, LogStash (with a Solr Output Plug-in), and Banana (the Solr port of Kibana), along with example collections and dashboards in order to rapidly enable proof-of-concepts and initial development/testing. See [http://www.lucidworks.com/lucidworks-silk/](http://www.lucidworks.com/lucidworks-silk/). 
-
-
-#### Building and installing from a war file
-Pull the repo from the "release" branch; versions 1.3.0, 1.2.0 and 1.1.0 will be tagged as v1.3.0, v1.2.0 and v1.1.0 respectively.  Run "ant" from within the banana directory to build the war file.
+#### Building and installing from a WAR file
+Pull the source code of Banana version that you want from the repo with the `release` branch; For example, version 1.5.0 will be tagged as v1.5.0. Then run a command line "ant" from within the banana directory to build the war file.
 
     cd $BANANA_REPO_HOME  
     ant 
