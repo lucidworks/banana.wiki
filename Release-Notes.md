@@ -1,3 +1,33 @@
+## Banana 1.6.0
+
+Banana 1.6.0 contains many new features, new panels, enhancements and bug fixes to improve the overall user experience
+and stability. Thank you to our growing community for your suggestions and contributions! Please continue sending us
+your feedback, so that we can further extend and improve Banana!
+
+This release includes the following key new features and improvements:
+
+1.  Hits panel can now show a stats value (e.g. min, max, mean, and etc).
+2.  Publish Banana WAR to Maven Central. [#203](https://github.com/lucidworks/banana/pull/203)
+3.  Fix d3.tip module.
+4.  Add a D3 Bar Chart panel. [#175](https://github.com/lucidworks/banana/pull/175)
+5.  Add an option to ignore stop words (English) in Tag cloud panel. [#174](https://github.com/lucidworks/banana/pull/174)
+6.  Add Antarctica to the World map in Map panel. [#173](https://github.com/lucidworks/banana/pull/173)
+7.  Add Sunburst panel. [#169](https://github.com/lucidworks/banana/pull/169)
+8.  Add banana-int conf directory to support Solr 5.x.
+9.  Add export option to Terms panel. [#228](https://github.com/lucidworks/banana/pull/228)
+10. Various bug fixes and improvements:
+    - Remove unused ajax-solr library.
+    - JSHint fixes. [#223](https://github.com/lucidworks/banana/pull/223)
+    - Update filesaver.js to the latest version . [#222](https://github.com/lucidworks/banana/pull/222)
+    - Translation of field names in Table micropanel. [#221](https://github.com/lucidworks/banana/pull/221)
+    - Allow human-friendly translations for facet fields to be defined on a per-dashboard basis. [#217](https://github.com/lucidworks/banana/pull/217)
+    - Update browser window/tab title to reflect current dashboard title. [#215](https://github.com/lucidworks/banana/pull/215)
+    - JS Docs for underscore.extended.js + kbn.js in src/app/components. [#206](https://github.com/lucidworks/banana/pull/215)
+    - Method documentation & typo clean-up in kbn.js. [#205](https://github.com/lucidworks/banana/pull/205)
+    - Fix IE bug in Map panel. [#204](https://github.com/lucidworks/banana/pull/204)
+    - Fix Terms panel bug: exclude_filter value change to empty. [#197](https://github.com/lucidworks/banana/pull/197)
+    - Centralize downloading / exporting response data. [#227](https://github.com/lucidworks/banana/pull/227)
+
 ## Banana 1.5.0: Released on 2 January 2015
 
 This release includes the following key new features and improvements:
