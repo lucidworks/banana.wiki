@@ -1,3 +1,7 @@
+## Banana 1.6.13
+
+This release adds protractor tests to cover basic tasks. The tests only work with Fusion for now.
+
 ## Banana 1.6.12
 
 NOTES about the skipped version numbers: we want to synchronize the code base between the two branches: _develop_ and _fusion_.
