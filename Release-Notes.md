@@ -1,3 +1,7 @@
+## Banana 1.6.15
+
+This release adds some changes and fixes to work with Fusion's Blob Store API correctly.
+
 ## Banana 1.6.14
 
 This release includes the change to dashboard saving / loading functionalities for Fusion. Now Fusion's Blob Store API will be
