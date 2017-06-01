@@ -1,3 +1,11 @@
+## Banana 1.6.17
+
+This release includes adding support for changes in Fusion 3.1 BlobStore API, which used for loading, saving, and searching dashboards. It also include the following bug fixes:
+1. Fix "to" field does not properly convert display of its text from ASCII.
+2. Fix issues with BlobStore API.
+3. Fix filter panel to display time filter in locale value, instead of UTC time.
+4. Fix error when running grunt build.
+
 ## Banana 1.6.16
 
 This release makes some configuration changes to improve the integration of Banana with Fusion 3.0.0. The following is the list of changes:
