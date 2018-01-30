@@ -1,3 +1,10 @@
+## Banana 1.6.19
+
+This release fixes a few minor bugs related to changes in Fusion 4.
+1. In Search Analytics dashboard, change global fq from type_s:query to type_s:response.
+2. Remove hard coded '/' prefix in query to load saved dashboards (due to change in Blob Store API).
+3. Rename saved dashboards field "name" to use "id" instead (due to change in Blob Store API).
+
 ## Banana 1.6.18
 
 This release includes bug fixes and adding support for changes in Blob Store API of Fusion 4. Here is the list of changes:
