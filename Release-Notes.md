@@ -1,3 +1,20 @@
+## Banana 1.6.20
+
+This release is for Fusion 4.1 which includes the followings:
+1. Add three new dashboards for Fusion: Service Logs, Access Logs, and Combined Logs dashboards.
+2. Service Logs dashboard will be the new default (home) dashboard in Fusion.
+3. Add Sub-row feature to Table panel. Sub-row allows a specified field to be shown by itself in its own row for each event
+in the table. You can also specify the maximum number of characters to be shown and the character offset number (from the
+beginning of the line).
+4. Fix the timepicker issue; date filter skip-back-one-day if browser time is behind UTC (SILK-345).
+5. Fix RangeFacet panel so that it does not add a global filter when first initialized. Now when a range facet panel is
+added to a dashboard, it will initially use the panel's settings, instead of creating a new range filter that effects the
+whole dashboard.
+6. Prevent duplicate filters from being repeatedly added to Filter panel (except for time filter). Now a user will not
+see duplicate filters being added to the Filter panel, when clicking on the same filter in a chart for multiple times.
+7. Allow duplicate for time filters, so that Histogram panel will work correctly.
+8. Change default collection from `logs` to `system_logs` in config.js for Fusion 4.1.
+
 ## Banana 1.6.19
 
 This release fixes a few minor bugs related to changes in Fusion 4.
