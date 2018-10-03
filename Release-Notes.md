@@ -1,3 +1,8 @@
+## Banana 1.6.21
+
+This release is for Fusion 4.1.1 which includes a minor bug fix for Search Analytics dashboard:
+* Changing `fq=type_s:response` to `fq=type:response` due to the schema changed in signal collections.
+
 ## Banana 1.6.20
 
 This release is for Fusion 4.1 which includes the followings:
