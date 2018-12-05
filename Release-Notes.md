@@ -1,3 +1,10 @@
+## Banana 1.6.22
+
+This release is for Fusion 4.2 which includes the following fixes:
+* Fix the cross-site scripting (XSS) vulnerability in the Terms panel when hovering over the chart.
+* Improve the Terms panel by using `stats` combining with `facet.pivot`, instead of `stats.facet`.
+* Change the Search Analytics dashboard (`lucidworks-searchanalytics.json`) to use `query` field instead of `query_s` field.
+
 ## Banana 1.6.21
 
 This release is for Fusion 4.1.1 which includes a minor bug fix for Search Analytics dashboard:
