@@ -1,3 +1,13 @@
+## Banana 1.6.23
+
+This release includes minor fixes for the default dashboards in Fusion 4.2:
+* Change to use `query` field instead of `query_s` field in the Metrics dashboard (`lucidworks-metrics.json`).
+* For the Signals dashboard (`lucidworks-signals.json`):
+  * Change from `query_s` to `query` field.
+  * Change from `type_s` to `type` field.
+  * Change from `doc_id_s` to `doc_ids_s` field.
+  * Remove `count_i` and `weight_d` fields.
+
 ## Banana 1.6.22
 
 This release is for Fusion 4.2 which includes the following fixes:
