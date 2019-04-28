@@ -1,12 +1,22 @@
 ## Banana 1.6.23
 
-This release includes minor fixes for the default dashboards in Fusion 4.2:
-* Change to use `query` field instead of `query_s` field in the Metrics dashboard (`lucidworks-metrics.json`).
-* For the Signals dashboard (`lucidworks-signals.json`):
-  * Change from `query_s` to `query` field.
-  * Change from `type_s` to `type` field.
-  * Change from `doc_id_s` to `doc_ids_s` field.
-  * Remove `count_i` and `weight_d` fields.
+This release includes the following bug fixes and improvement:
+1. Fix "to" field does not properly convert display of its text from ASCII.
+1. Fix filter panel to display time filter in locale value, instead of UTC time.
+1. Fix error when running grunt build.
+1. Fix for Sunburst panel rendering issue in Firefox.
+1. Fix for CSV exporting issue in Terms panel.
+1. Fix for CSV exporting issue in Full Text Search panel, where a custom query does not take effect.
+1. Fix the Filter panel querystring encoding bug when trying to add a filter manually.
+1. Fix the delete saved dashboards issue in Solr 7+ (changing the delete method from using stream.body to POST /update with XML delete command).
+1. Fix issues with BlobStore API (for Lucidworks Fusion) to add support for changes in Fusion 3.1 BlobStore API, which used for loading, saving, and searching dashboards.
+1. Fix bugs in the default dashboards in Fusion 4.2:
+    * Change to use `query` field instead of `query_s` field in the Metrics dashboard (`lucidworks-metrics.json`).
+    * For the Signals dashboard (`lucidworks-signals.json`):
+        * Change from `query_s` to `query` field.
+        * Change from `type_s` to `type` field.
+        * Change from `doc_id_s` to `doc_ids_s` field.
+        * Remove `count_i` and `weight_d` fields.
 
 ## Banana 1.6.22
 
