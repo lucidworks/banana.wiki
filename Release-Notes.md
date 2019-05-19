@@ -1,3 +1,10 @@
+## Banana 1.6.24
+
+This release includes the following bug fixes and improvement:
+1. Fix the filter panel where we cannot add more than one filer when clicking on the plus icon.
+1. Fix the Sankey panel. [#338](https://github.com/lucidworks/banana/pull/338)
+1. Allow the Terms panel to have a horizontal bar chart. [#338](https://github.com/lucidworks/banana/pull/338)
+
 ## Banana 1.6.23
 
 This release includes the following bug fixes and improvement:
