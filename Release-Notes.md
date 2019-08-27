@@ -1,3 +1,9 @@
+## Banana 1.6.25
+
+This release includes the following bug fixes and improvement:
+1. Remove the double URI encoding issue in Filter service. [#343](https://github.com/lucidworks/banana/pull/343)
+1. Fix rounding issue in the relative mode of the Timepicker panel. [#346](https://github.com/lucidworks/banana/pull/346)
+
 ## Banana 1.6.24
 
 This release includes the following bug fixes and improvement:
