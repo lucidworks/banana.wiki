@@ -11,6 +11,23 @@ This release includes the following bug fixes and improvement:
 1. Added support for Travis CI
 1. Using collections API instead of cores API to populate collections list
 
+## Banana 1.6.26
+
+This release includes the following bug fixes and improvement:
+
+1. Enhance heatmap
+    * Add axis and axis labels
+    * Add axis grid and ticks
+    * Add gradient legend and ranges
+    * Fix heatmap transpose icon
+    * Enhance positioning and padding of panel elements
+    * Fix bettermap tooltip and hint text
+1. Enhance hits panel
+    * Add panel horizontal and vertical direction option
+    * Fix metrics text and label overlap and margins
+1. Fix bettermap render issue when resized
+1. Fix jshint warnings
+
 ## Banana 1.6.25
 
 This release includes the following bug fixes and improvement:
